@@ -31,7 +31,7 @@
 
 * **2.3 센서**
   * 마이캣 제어 웹
-  [maicat_web_control_ko_v1.0.0.zip](https://github.com/user-attachments/files/25309699/maicat_web_control_ko_v1.0.0.zip)
+  [maicat_web_control_ko_v1.0.1.zip](https://github.com/user-attachments/files/36024353/maicat_web_control_ko_v1.0.1.zip)
 
 ### [3장] 소프트웨어와 로봇 제어
 * **3.2 관절 제어와 보행 패턴**
